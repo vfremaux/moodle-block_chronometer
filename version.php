@@ -17,17 +17,19 @@
 /**
  * Version details
  *
- * @package    block_calendar_upcoming
- * @copyright  1999 onwards Martin Dougiamas (http://dougiamas.com)
+ * @package    block_chronometer
+ * @copyright  2006 Valery Fremaux (valery.fremaux@gmail.com)
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2015061400;        // The current plugin version (Date: YYYYMMDDXX)
-$plugin->requires  = 2018042700;        // Requires this Moodle version
-$plugin->release = '3.5.0 (Build 2015061400)';
+$plugin->version   = 2025042900;        // The current plugin version (Date: YYYYMMDDXX)
+$plugin->requires  = 2022112801;        // Requires this Moodle version
+$plugin->release = '4.5.0 (Build 2025042900)';
 $plugin->component = 'block_chronometer'; // Full name of the plugin (used for diagnostics)
+$plugin->supported = [403,405];
+$plugin->maturity = MATURITY_STABLE;
 
 // Non moodle attributes.
-$plugin->codeincrement = '3.5.0000';
+$plugin->codeincrement = '4.5.0000';
