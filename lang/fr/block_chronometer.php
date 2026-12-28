@@ -14,6 +14,10 @@
 // You should have received a copy of the GNU General Public License
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
 $string['chronometer:addinstance'] = 'Ajouter un chronomètre';
 $string['chronometer:myaddinstance'] = 'Ajouter un chronomètre à la page personnalisée';
 $string['chronometer:hascontrol'] = 'A les commandes du chronomètre';

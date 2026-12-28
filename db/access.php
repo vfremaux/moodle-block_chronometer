@@ -30,6 +30,12 @@
 //
 // For the core capabilities, the variable is $moodle_capabilities.
 
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
+defined('MOODLE_INTERNAL') || die();
+
 $capabilities = array(
 
     'block/chronometer:addinstance' => array(
