@@ -1,5 +1,11 @@
 <?php
 
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
+defined('MOODLE_INTERNAL') || die();
+
 $sizeoptions = array(
     'little' => get_string('little', 'block_chronometer'),
     'medium' => get_string('medium', 'block_chronometer'),
