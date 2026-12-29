@@ -18,9 +18,22 @@
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
 
+/**
+ * Block chronometer renderer class.
+ * @copyright  2006 Valery Fremaux (valery.fremaux@gmail.com)
+ * @license http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @package block_chronometer
+ */
 class block_chronometer_renderer extends plugin_renderer_base {
 
-    function chronometer($controlpanel, $loaddotmatrix, $time) {
+    /**
+     * Chronometer.
+     * @param mixed $controlpanel
+     * @param mixed $loaddotmatrix
+     * @param int $time
+     * @return mixed
+     */
+    public function chronometer($controlpanel, $loaddotmatrix, $time) {
         $str = '';
 
         $str .= '<script type="text/javascript">';
@@ -40,8 +53,10 @@ class block_chronometer_renderer extends plugin_renderer_base {
         $str .= '<form action="" method="post" name="chronometerForm" id="chronometerForm">';
         $str .= $controlpanel;
         $str .= '<p align="center">';
-        $str .= '<span id="chrono-display" class="chronometer fontsforweb_fontid_1091 '.$fontsizeclass.'">0 '.get_string('daytag', 'block_chronometer').' 00:00:00 / 0</span><br /><br />';
-        $str .= '<span id="chrono-display-sec" class="chronometer fontsforweb_fontid_1091 '.$fontsizeclass.'">0 / 0 sec</span> (total)';
+        $class = 'chronometer fontsforweb_fontid_1091 '.$fontsizeclass;
+        $str .= '<span id="chrono-display" class="'.$class.'">0 '.get_string('daytag', 'block_chronometer');
+        $str .= ' 00:00:00 / 0</span><br /><br />';
+        $str .= '<span id="chrono-display-sec" class="'.$class.'">0 / 0 sec</span> (total)';
         $str .= '</p>';
         $fonturl = new moodle_url('/blocks/chronometer/fonts/dotmatrx.ttf');
         $str .= '<a href="'.$fonturl.'" target="_blank" style="font-size : smaller">'.$loaddotmatrix.'</a>';

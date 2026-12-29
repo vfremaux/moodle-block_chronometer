@@ -13,44 +13,44 @@ function startChronometer() {
 function runChronometer() {
     started = 1;
 
-    if (m < 10){
+    if (m < 10) {
          mt = '0' + m;
     } else {
        mt = m;
     }
 
-    if (h < 10){
+    if (h < 10) {
         ht = '0' + h;
     } else {
         ht = h;
     }
 
-    if (s < 10){
+    if (s < 10) {
         st = '0' + s;
     } else {
         st = s;
     }
 
     chronoId = document.getElementById('chrono-display');
-    chronoId.innerHTML = j+' '+daytag+' '+ht+':'+mt+':'+st+' / ' + dd;
+    chronoId.innerHTML = j + ' ' + daytag + ' ' + ht + ':' + mt + ':' + st + ' / ' + dd;
     chronoIdSec = document.getElementById('chrono-display-sec');
     chronoIdSec.innerHTML = ss + ' / ' + dd + ' sec';
     dd++;
 
-    if (dd == 10){
+    if (dd == 10) {
         s = eval(s) + 1;
         ss++;
         dd = 0;
     }
-    if (s == 60){
+    if (s == 60) {
         s = 0;
         m++;
     }
-    if (m == 60){
+    if (m == 60) {
         m = 0;
         h++;
     }
-    if (h == 24){
+    if (h == 24) {
         h = 0;
         j++;
     }
@@ -58,7 +58,7 @@ function runChronometer() {
     chrono = window.setTimeout('runChronometer()', 100);
 }
 
-function stopChronometer(){
+function stopChronometer() {
     if (!started) {
         return;
     }
@@ -66,7 +66,7 @@ function stopChronometer(){
     started = 0;
 }
 
-function resetChronometer(){
+function resetChronometer() {
     if (started) {
         return;
     }
@@ -78,7 +78,7 @@ function resetChronometer(){
     dd = 0;
 
     chronoId = document.getElementById('chrono-display');
-    chronoId.innerHTML = "0 "+daytag+" 00:00:00 / 0";
+    chronoId.innerHTML = "0 " + daytag + " 00:00:00 / 0";
     chronoIdSec = document.getElementById('chrono-display-sec');
     chronoIdSec.innerHTML = '00 / 0 sec';
 }

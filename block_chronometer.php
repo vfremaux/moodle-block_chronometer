@@ -18,43 +18,53 @@
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
 
+/**
+ * Block chronometer class.
+ * @copyright  2006 Valery Fremaux (valery.fremaux@gmail.com)
+ * @license http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @package block_chronometer
+ */
 class block_chronometer extends block_base {
 
-    function init() {
+    /**
+     * Standard initialization.
+     */
+    public function init() {
         global $PAGE;
         $this->title = get_string('pluginname', 'block_chronometer');
         $PAGE->requires->js('/blocks/chronometer/js/chronometer.js');
         try {
             $PAGE->requires->css('/blocks/chronometer/fonts/font.css');
         } catch (Exception $e) {
+            // Failure is ignored.
         }
     }
 
     /**
-    * is the bloc configurable ?
-    */
-    function has_config() {
+     * is the bloc configurable ?
+     */
+    public function has_config() {
         return true;
     }
 
     /**
-    * is the bloc configurable ?
-    */
-    function instance_allow_multiple() {
+     * is the bloc configurable ?
+     */
+    public function instance_allow_multiple() {
         return false;
     }
 
     /**
-    * do we have local config
-    */
-    function instance_allow_config() {
+     * do we have local config
+     */
+    public function instance_allow_config() {
         return true;
     }
 
     /**
-    * check conditions for visibility
-    */
-    function is_empty(){
+     * check conditions for visibility
+     */
+    public function is_empty() {
         $this->get_content();
         return(empty($this->content->text) && empty($this->content->footer));
     }
@@ -62,10 +72,10 @@ class block_chronometer extends block_base {
     /**
      * Produce content for the bloc
      */
-    function get_content() {
-        global $USER, $CFG, $COURSE, $DB, $PAGE;
+    public function get_content() {
+        global $USER, $COURSE, $DB, $PAGE;
 
-        $timespent = $DB->get_record('block_chronometer', array('courseid' => $COURSE->id, 'userid' => $USER->id));
+        $timespent = $DB->get_record('block_chronometer', ['courseid' => $COURSE->id, 'userid' => $USER->id]);
 
         if (!$timespent) {
             if (empty($this->time)) {

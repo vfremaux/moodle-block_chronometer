@@ -28,12 +28,12 @@ defined('MOODLE_INTERNAL') || die();
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
 // phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
 
-$plugin->version   = 2025042900;        // The current plugin version (Date: YYYYMMDDXX)
-$plugin->requires  = 2022112801;        // Requires this Moodle version
+$plugin->version   = 2025042900;        // The current plugin version (Date: YYYYMMDDXX).
+$plugin->requires  = 2022112801;        // Requires this Moodle version.
 $plugin->release = '4.5.0 (Build 2025042900)';
-$plugin->component = 'block_chronometer'; // Full name of the plugin (used for diagnostics)
-$plugin->supported = [403,405];
+$plugin->component = 'block_chronometer'; // Full name of the plugin (used for diagnostics).
+$plugin->supported = [403, 405];
 $plugin->maturity = MATURITY_STABLE;
 
 // Non moodle attributes.
-$plugin->codeincrement = '4.5.0001';
+$plugin->codeincrement = '4.5.0003';

@@ -24,17 +24,19 @@
  * @package     block_chronometer
  * @author      Moodle 2.x Valery Fremaux <valery.fremaux@gmail.com>
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @copyright  2006 Valery Fremaux (valery.fremaux@gmail.com)
  */
 
+/**
+ * Block chronometer edit form class.
+ */
 class block_chronometer_edit_form extends block_edit_form {
 
+    /**
+     * Specific definition.
+     * @param mixed $mform
+     */
     protected function specific_definition($mform) {
-
-        if (!empty($this->block->instance)) {
-            $config = unserialize(base64_decode($this->block->instance->configdata));
-        } else {
-            $config = false;
-        }
 
         $mform->addElement('header', 'configheader', get_string('blocksettings', 'block'));
 
