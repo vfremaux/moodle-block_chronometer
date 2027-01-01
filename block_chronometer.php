@@ -25,7 +25,6 @@
  * @package block_chronometer
  */
 class block_chronometer extends block_base {
-
     /**
      * Standard initialization.
      */
@@ -79,7 +78,7 @@ class block_chronometer extends block_base {
 
         if (!$timespent) {
             if (empty($this->time)) {
-                $this->time = new StdClass;
+                $this->time = new StdClass();
                 $this->time->seconds = 0;
                 $this->time->minutes = 0;
                 $this->time->hours = 0;
@@ -101,7 +100,7 @@ class block_chronometer extends block_base {
             return $this->content;
         }
 
-        $this->content = new stdClass;
+        $this->content = new stdClass();
         $this->content->text = '';
         $this->content->footer = '';
 
@@ -130,4 +129,3 @@ class block_chronometer extends block_base {
         return $this->content;
     }
 }
-

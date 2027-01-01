@@ -25,7 +25,6 @@
  * @package block_chronometer
  */
 class block_chronometer_renderer extends plugin_renderer_base {
-
     /**
      * Chronometer.
      * @param mixed $controlpanel

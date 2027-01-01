@@ -31,7 +31,6 @@
  * Block chronometer edit form class.
  */
 class block_chronometer_edit_form extends block_edit_form {
-
     /**
      * Specific definition.
      * @param mixed $mform
@@ -41,6 +40,5 @@ class block_chronometer_edit_form extends block_edit_form {
         $mform->addElement('header', 'configheader', get_string('blocksettings', 'block'));
 
         $mform->addElement('advcheckbox', 'config_allowstudentcontrol', get_string('allowstudentcontrol', 'block_chronometer'), '');
-
     }
 }

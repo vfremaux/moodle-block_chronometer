@@ -38,4 +38,3 @@ $timerec->minute = date('h', $time);
 $timerec->sec = date('h', $time);
 
 echo json_encode($teimerec);
-
